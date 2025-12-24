@@ -61,7 +61,7 @@
                     <td>$row[created_at]</td>
                     <td>
                         <a href='/myshop/update.php?id=$row[id]' class='btn btn-warning'>Update</a>
-                        <a href='/myshop/delete.php?$row[id]' class='btn btn-danger'>Delete</a>
+                        <a href='/myshop/delete.php?id=$row[id]' class='btn btn-danger'>Delete</a>
                     </td>
                 </tr>";
                 }
