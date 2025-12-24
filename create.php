@@ -72,7 +72,7 @@
   </div>
   <div class="form-group">
     <label for="">Phone</label>
-    <input type="number" class="form-control" id="" name="phone" aria-describedby="">
+    <input type="text" class="form-control" id="" name="phone" aria-describedby="">
     
   </div>
   <div class="form-group">
